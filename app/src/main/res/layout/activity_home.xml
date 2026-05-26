@@ -1,0 +1,490 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_background">
+
+    <!-- Top bar -->
+    <RelativeLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="20dp"
+        android:paddingTop="44dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvWelcome"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/welcome"
+                android:textColor="@color/white_80"
+                android:textSize="14sp"/>
+
+            <TextView
+                android:id="@+id/tvUserName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/guest_user"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvStats"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/premium_stats"
+                android:textColor="@color/gold"
+                android:textSize="11sp"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <!-- Language + Logout on right -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:background="@drawable/lang_container"
+                android:padding="4dp">
+
+                <TextView
+                    android:id="@+id/btnLangHy"
+                    android:layout_width="44dp"
+                    android:layout_height="28dp"
+                    android:text="@string/lang_armenian"
+                    android:textColor="@color/white"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:background="@drawable/lang_button_active"/>
+
+                <TextView
+                    android:id="@+id/btnLangEn"
+                    android:layout_width="44dp"
+                    android:layout_height="28dp"
+                    android:text="@string/lang_english"
+                    android:textColor="@color/white_80"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:background="@drawable/lang_button_inactive"
+                    android:layout_marginStart="4dp"/>
+
+                <TextView
+                    android:id="@+id/btnLangRu"
+                    android:layout_width="44dp"
+                    android:layout_height="28dp"
+                    android:text="@string/lang_russian"
+                    android:textColor="@color/white_80"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:gravity="center"
+                    android:background="@drawable/lang_button_inactive"
+                    android:layout_marginStart="4dp"/>
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/btnSignOut"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@drawable/btn_icon_bg"
+                android:src="@android:drawable/ic_lock_power_off"
+                android:layout_marginStart="8dp"
+                android:tint="@color/accent"
+                android:contentDescription="@string/sign_out"/>
+
+        </LinearLayout>
+    </RelativeLayout>
+
+    <!-- Category title -->
+    <TextView
+        android:id="@+id/tvChooseCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/topBar"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/choose_category"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:textStyle="bold"/>
+
+    <!-- Categories grid -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tvChooseCategory"
+        android:layout_marginTop="16dp"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:paddingBottom="40dp">
+
+            <!-- Premium features -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <TextView
+                    android:id="@+id/btnDailyChallenge"
+                    android:layout_width="0dp"
+                    android:layout_height="64dp"
+                    android:layout_weight="1"
+                    android:layout_margin="6dp"
+                    android:gravity="center"
+                    android:text="@string/daily_challenge_card"
+                    android:textColor="@color/white"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/btn_primary"
+                    android:padding="10dp"/>
+
+                <TextView
+                    android:id="@+id/btnLearningMode"
+                    android:layout_width="0dp"
+                    android:layout_height="64dp"
+                    android:layout_weight="1"
+                    android:layout_margin="6dp"
+                    android:gravity="center"
+                    android:text="@string/learning_mode_card"
+                    android:textColor="@color/white"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:background="@drawable/btn_secondary"
+                    android:padding="10dp"/>
+            </LinearLayout>
+
+            <!-- Row 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:orientation="horizontal">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardMath"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_margin="6dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="#1E1E3A"
+                    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="16dp">
+
+                        <View
+                            android:layout_width="60dp"
+                            android:layout_height="60dp"
+                            android:background="@drawable/cat_icon_math_bg"
+                            android:layout_alignParentTop="true"/>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="∑"
+                            android:textColor="#6C63FF"
+                            android:textSize="30sp"
+                            android:textStyle="bold"
+                            android:layout_alignParentTop="true"
+                            android:layout_marginStart="12dp"
+                            android:layout_marginTop="10dp"/>
+
+                        <TextView
+                            android:id="@+id/tvCatMath"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/cat_math"
+                            android:textColor="@color/white"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginBottom="24dp"/>
+
+                        <TextView
+                            android:id="@+id/tvCatMathDesc"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/cat_math_desc"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="11sp"
+                            android:layout_alignParentBottom="true"
+                            android:maxLines="2"/>
+
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardFootball"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_margin="6dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="#1E1E3A"
+                    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="⚽"
+                            android:textSize="32sp"
+                            android:layout_alignParentTop="true"/>
+
+                        <TextView
+                            android:id="@+id/tvCatFootball"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/cat_football"
+                            android:textColor="@color/white"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginBottom="24dp"/>
+
+                        <TextView
+                            android:id="@+id/tvCatFootballDesc"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/cat_football_desc"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="11sp"
+                            android:layout_alignParentBottom="true"
+                            android:maxLines="2"/>
+
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+            <!-- Row 2 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:orientation="horizontal">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardChess"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_margin="6dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="#1E1E3A"
+                    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="♟"
+                            android:textSize="32sp"
+                            android:textColor="#FDCB6E"
+                            android:layout_alignParentTop="true"/>
+
+                        <TextView
+                            android:id="@+id/tvCatChess"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/cat_chess"
+                            android:textColor="@color/white"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginBottom="24dp"/>
+
+                        <TextView
+                            android:id="@+id/tvCatChessDesc"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/cat_chess_desc"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="11sp"
+                            android:layout_alignParentBottom="true"
+                            android:maxLines="2"/>
+
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardTech"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_margin="6dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="#1E1E3A"
+                    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="16dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="💻"
+                            android:textSize="32sp"
+                            android:layout_alignParentTop="true"/>
+
+                        <TextView
+                            android:id="@+id/tvCatTech"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/cat_tech"
+                            android:textColor="@color/white"
+                            android:textSize="16sp"
+                            android:textStyle="bold"
+                            android:layout_alignParentBottom="true"
+                            android:layout_marginBottom="24dp"/>
+
+                        <TextView
+                            android:id="@+id/tvCatTechDesc"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/cat_tech_desc"
+                            android:textColor="@color/text_secondary"
+                            android:textSize="11sp"
+                            android:layout_alignParentBottom="true"
+                            android:maxLines="2"/>
+
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:orientation="horizontal">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardGeography"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_margin="6dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="#1E1E3A"
+                    xmlns:app="http://schemas.android.com/apk/res-auto">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🌍" android:textSize="32sp" android:layout_alignParentTop="true"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvCatGeography" android:text="@string/cat_geography" android:textColor="@color/white" android:textSize="16sp" android:textStyle="bold" android:layout_alignParentBottom="true" android:layout_marginBottom="24dp"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvCatGeographyDesc" android:text="@string/cat_geography_desc" android:textColor="@color/text_secondary" android:textSize="11sp" android:layout_alignParentBottom="true" android:maxLines="2"/>
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardHistory"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_margin="6dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="#1E1E3A"
+                    xmlns:app="http://schemas.android.com/apk/res-auto">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🏛" android:textSize="32sp" android:layout_alignParentTop="true"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvCatHistory" android:text="@string/cat_history" android:textColor="@color/white" android:textSize="16sp" android:textStyle="bold" android:layout_alignParentBottom="true" android:layout_marginBottom="24dp"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvCatHistoryDesc" android:text="@string/cat_history_desc" android:textColor="@color/text_secondary" android:textSize="11sp" android:layout_alignParentBottom="true" android:maxLines="2"/>
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="180dp"
+                android:orientation="horizontal">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardScience"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_margin="6dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="#1E1E3A"
+                    xmlns:app="http://schemas.android.com/apk/res-auto">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔬" android:textSize="32sp" android:layout_alignParentTop="true"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvCatScience" android:text="@string/cat_science" android:textColor="@color/white" android:textSize="16sp" android:textStyle="bold" android:layout_alignParentBottom="true" android:layout_marginBottom="24dp"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvCatScienceDesc" android:text="@string/cat_science_desc" android:textColor="@color/text_secondary" android:textSize="11sp" android:layout_alignParentBottom="true" android:maxLines="2"/>
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardCinema"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_margin="6dp"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="#1E1E3A"
+                    xmlns:app="http://schemas.android.com/apk/res-auto">
+                    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🎬" android:textSize="32sp" android:layout_alignParentTop="true"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvCatCinema" android:text="@string/cat_cinema" android:textColor="@color/white" android:textSize="16sp" android:textStyle="bold" android:layout_alignParentBottom="true" android:layout_marginBottom="24dp"/>
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvCatCinemaDesc" android:text="@string/cat_cinema_desc" android:textColor="@color/text_secondary" android:textSize="11sp" android:layout_alignParentBottom="true" android:maxLines="2"/>
+                    </RelativeLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardGeneral"
+                android:layout_width="match_parent"
+                android:layout_height="150dp"
+                android:layout_margin="6dp"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="8dp"
+                app:cardBackgroundColor="#1E1E3A"
+                xmlns:app="http://schemas.android.com/apk/res-auto">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🧠" android:textSize="32sp" android:layout_alignParentTop="true"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvCatGeneral" android:text="@string/cat_general" android:textColor="@color/white" android:textSize="16sp" android:textStyle="bold" android:layout_alignParentBottom="true" android:layout_marginBottom="24dp"/>
+                    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/tvCatGeneralDesc" android:text="@string/cat_general_desc" android:textColor="@color/text_secondary" android:textSize="11sp" android:layout_alignParentBottom="true" android:maxLines="2"/>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+
+</RelativeLayout>

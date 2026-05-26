@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1A1A2E</color>
+    <color name="primary_dark">#16213E</color>
+    <color name="accent">#E94560</color>
+    <color name="accent_light">#FF6B6B</color>
+    <color name="gold">#FFD700</color>
+    <color name="white">#FFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="card_bg">#1E1E3A</color>
+    <color name="surface">#252545</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0CC</color>
+    <color name="correct_green">#4CAF50</color>
+    <color name="wrong_red">#F44336</color>
+    <color name="option_default">#2A2A4A</color>
+    <color name="math_color">#6C63FF</color>
+    <color name="football_color">#00B894</color>
+    <color name="chess_color">#FDCB6E</color>
+    <color name="tech_color">#E94560</color>
+    <color name="gradient_start">#1A1A2E</color>
+    <color name="gradient_end">#16213E</color>
+    <color name="transparent">#00000000</color>
+    <color name="hint_color">#7070A0</color>
+    <color name="divider">#2A2A4A</color>
+</resources>

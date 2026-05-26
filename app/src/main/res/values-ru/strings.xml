@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alians Quiz</string>
+    <string name="lang_armenian">ՀԱՅ</string>
+    <string name="lang_english">ENG</string>
+    <string name="lang_russian">RU</string>
+    <string name="splash_tagline">Проверь свои знания</string>
+    <string name="sign_in">Вход</string>
+    <string name="register">Регистрация</string>
+    <string name="email">Эл. почта</string>
+    <string name="password">Пароль</string>
+    <string name="confirm_password">Подтвердите пароль</string>
+    <string name="sign_in_button">Войти</string>
+    <string name="register_button">Создать аккаунт</string>
+    <string name="sign_in_as_guest">Войти как гость</string>
+    <string name="no_account">Нет аккаунта?</string>
+    <string name="have_account">Уже есть аккаунт?</string>
+    <string name="register_link">Зарегистрироваться</string>
+    <string name="signin_link">Войти</string>
+    <string name="verification_sent">Письмо подтверждения отправлено. Проверьте почту.</string>
+    <string name="error_empty_fields">Заполните все поля</string>
+    <string name="error_password_mismatch">Пароли не совпадают</string>
+    <string name="error_invalid_email">Введите правильный email</string>
+    <string name="error_short_password">Пароль должен быть не менее 6 символов</string>
+    <string name="error_signin">Неверный email или пароль</string>
+    <string name="error_email_exists">Этот email уже зарегистрирован</string>
+    <string name="verify_email_title">Подтвердите email</string>
+    <string name="verify_email_message">На вашу почту отправлено письмо. Подтвердите email перед входом.</string>
+    <string name="ok">OK</string>
+    <string name="welcome">Добро пожаловать!</string>
+    <string name="choose_category">Выберите категорию</string>
+    <string name="sign_out">Выйти</string>
+    <string name="guest_user">Гость</string>
+    <string name="questions_count">10 вопросов</string>
+    <string name="cat_math">Математика</string>
+    <string name="cat_football">Футбол</string>
+    <string name="cat_chess">Шахматы</string>
+    <string name="cat_tech">Технологии / IT</string>
+    <string name="cat_geography">География</string>
+    <string name="cat_history">История</string>
+    <string name="cat_science">Наука</string>
+    <string name="cat_cinema">Фильмы / Кино</string>
+    <string name="cat_general">Общие знания</string>
+    <string name="cat_math_desc">Числа, логика и задачи</string>
+    <string name="cat_football_desc">ЧМ, клубы и легенды</string>
+    <string name="cat_chess_desc">Стратегия, фигуры и чемпионы</string>
+    <string name="cat_tech_desc">Компьютеры, интернет и инновации</string>
+    <string name="cat_geography_desc">Страны, столицы и Земля</string>
+    <string name="cat_history_desc">События, люди и цивилизации</string>
+    <string name="cat_science_desc">Космос, природа и опыты</string>
+    <string name="cat_cinema_desc">Фильмы, герои и истории</string>
+    <string name="cat_general_desc">Смешанные умные вопросы</string>
+    <string name="question_of">Вопрос %1$d из %2$d</string>
+    <string name="correct">✓ Правильно!</string>
+    <string name="wrong">✗ Неверно!</string>
+    <string name="next">Далее →</string>
+    <string name="finish">Показать результат</string>
+    <string name="correct_answer">Правильный ответ: %1$s</string>
+    <string name="explanation_label">💡 ОБЪЯСНЕНИЕ</string>
+    <string name="fun_fact_label">⭐ ИНТЕРЕСНЫЙ ФАКТ</string>
+    <string name="your_score">Ваш результат</string>
+    <string name="out_of">%1$d правильных из %2$d</string>
+    <string name="result_excellent">Отлично! 🏆</string>
+    <string name="result_very_good">Очень хорошо! 🌟</string>
+    <string name="result_good">Хорошо, но нужна практика 📚</string>
+    <string name="result_try_again">Попробуйте ещё раз! 💪</string>
+    <string name="play_again">Играть снова</string>
+    <string name="back_home">На главную</string>
+
+    <string name="daily_challenge">Ежедневный вызов</string>
+    <string name="daily_challenge_card">🔥 Ежедневный вызов
+5 смешанных вопросов</string>
+    <string name="learning_mode">Режим обучения</string>
+    <string name="learning_mode_card">📚 Обучение
+Читай перед викториной</string>
+    <string name="premium_stats">🔥 Серия: 0 дн. • 🏆 Лучший: 0%</string>
+    <string name="learning_content">🧠 Математика
+Тренируй формулы, проценты, корни и логическое мышление. После каждого ответа читай объяснение, а не просто запоминай вариант.
+
+♟️ Шахматы
+Изучи движение фигур, контроль центра, мат, пат и рокировку.
+
+⚽ Футбол
+Узнай больше о чемпионатах мира, клубах, легендах, правилах и известных стадионах.
+
+💻 Технологии / IT
+Повтори основы программирования, интернета, ИИ и компьютеров.
+
+🌍 География, история, наука и кино
+Используй каждую викторину как мини-урок. Если ответ неправильный, прочитай объяснение и попробуй снова.
+
+🏆 Совет
+Проходи ежедневный вызов каждый день, чтобы держать серию и открывать достижения.</string>
+</resources>

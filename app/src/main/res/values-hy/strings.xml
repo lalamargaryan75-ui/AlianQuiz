@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alians Quiz</string>
+
+    <!-- Language -->
+    <string name="lang_armenian">ՀԱՅ</string>
+    <string name="lang_english">ENG</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Ստուգի՛ր քո գիտելիքները</string>
+
+    <!-- Auth -->
+    <string name="sign_in">Մուտք</string>
+    <string name="register">Գրանցում</string>
+    <string name="email">Էլ. հասցե</string>
+    <string name="password">Գաղտնաբառ</string>
+    <string name="confirm_password">Հաստատել գաղտնաբառը</string>
+    <string name="sign_in_button">Մուտք գործել</string>
+    <string name="register_button">Ստեղծել հաշիվ</string>
+    <string name="sign_in_as_guest">Մուտք որպես հյուր</string>
+    <string name="no_account">Հաշիվ չունե՞ք:</string>
+    <string name="have_account">Արդեն հաշիվ ունե՞ք:</string>
+    <string name="register_link">Գրանցվել</string>
+    <string name="signin_link">Մուտք գործել</string>
+    <string name="verification_sent">Հաստատման նամակ է ուղարկվել։ Ստուգե՛ք ձեր էլ. փոստը։</string>
+    <string name="error_empty_fields">Խնդրում ենք լրացնել բոլոր դաշտերը</string>
+    <string name="error_password_mismatch">Գաղտնաբառերը չեն համընկնում</string>
+    <string name="error_invalid_email">Խնդրում ենք մուտքագրել վավեր էլ. հասցե</string>
+    <string name="error_short_password">Գաղտնաբառը պետք է լինի առնվազն 6 նիշ</string>
+    <string name="error_signin">Սխալ էլ. հասցե կամ գաղտնաբառ</string>
+    <string name="error_email_exists">Այս էլ. հասցեն արդեն գրանցված է</string>
+    <string name="verify_email_title">Հաստատե՛ք ձեր էլ. հասցեն</string>
+    <string name="verify_email_message">Հաստատման նամակ է ուղարկվել ձեր հասցեին։ Խնդրում ենք հաստատել մուտք գործելուց առաջ։</string>
+    <string name="ok">Լավ</string>
+
+    <!-- Home -->
+    <string name="welcome">Բարի գալուստ!</string>
+    <string name="choose_category">Ընտրե՛ք կատեգորիա</string>
+    <string name="sign_out">Ելք</string>
+    <string name="guest_user">Հյուր</string>
+    <string name="questions_count">10 հարց</string>
+
+    <!-- Categories -->
+    <string name="cat_math">Մաթեմատիկա</string>
+    <string name="cat_football">Ֆուտբոլ</string>
+    <string name="cat_chess">Շախմատ</string>
+    <string name="cat_tech">Տեխնոլոգիա / IT</string>
+    <string name="cat_math_desc">Թվեր, Տրամաբանություն և Խնդիրներ</string>
+    <string name="cat_football_desc">Աշխարհի Գավաթ, Ակումբներ և Լեգենդներ</string>
+    <string name="cat_chess_desc">Ռազմավարություն, Խաղաքարեր և Չեմպիոններ</string>
+    <string name="cat_tech_desc">Համակարգիչներ, Ինտերնետ և Նորարարություն</string>
+
+    <!-- Quiz -->
+    <string name="question_of">Հարց %1$d / %2$d</string>
+    <string name="correct">✓ Ճիշտ է!</string>
+    <string name="wrong">✗ Սխալ է!</string>
+    <string name="next">Հաջորդ →</string>
+    <string name="finish">Տեսնել արդյունքները</string>
+    <string name="correct_answer">Ճիշտ պատասխան՝ %1$s</string>
+
+    <!-- Educational cards -->
+    <string name="explanation_label">💡 ԲԱՑԱՏՐՈՒԹՅՈՒՆ</string>
+    <string name="fun_fact_label">⭐ ՀԵՏԱՔՐՔԻՐ ՓԱՍՏ</string>
+
+    <!-- Result -->
+    <string name="your_score">Ձեր արդյունքը</string>
+    <string name="out_of">%1$d ճիշտ %2$d-ից</string>
+    <string name="result_excellent">Գերազանց! 🏆</string>
+    <string name="result_very_good">Շատ լավ! 🌟</string>
+    <string name="result_good">Լավ, բայց պահանջում է վարժություն 📚</string>
+    <string name="result_try_again">Կրկին փորձե՛ք! 💪</string>
+    <string name="play_again">Խաղալ կրկին</string>
+    <string name="back_home">Վերադառնալ</string>
+
+    <string name="lang_russian">RU</string>
+    <string name="cat_geography">Աշխարհագրություն</string>
+    <string name="cat_history">Պատմություն</string>
+    <string name="cat_science">Գիտություն</string>
+    <string name="cat_cinema">Ֆիլմեր / Կինո</string>
+    <string name="cat_general">Ընդհանուր գիտելիքներ</string>
+    <string name="cat_geography_desc">Երկրներ, մայրաքաղաքներ և Երկիր</string>
+    <string name="cat_history_desc">Իրադարձություններ, մարդիկ և քաղաքակրթություններ</string>
+    <string name="cat_science_desc">Տիեզերք, բնություն և փորձեր</string>
+    <string name="cat_cinema_desc">Ֆիլմեր, հերոսներ և պատմություններ</string>
+    <string name="cat_general_desc">Խառը հետաքրքիր հարցեր</string>
+
+    <string name="daily_challenge">Օրվա մարտահրավեր</string>
+    <string name="daily_challenge_card">🔥 Օրվա մարտահրավեր
+5 խառը հետաքրքիր հարց</string>
+    <string name="learning_mode">Ուսուցման բաժին</string>
+    <string name="learning_mode_card">📚 Ուսուցում
+Կարդա quiz-ից առաջ</string>
+    <string name="premium_stats">🔥 Սերիա՝ 0 օր • 🏆 Լավագույնը՝ 0%</string>
+    <string name="learning_content">🧠 Մաթեմատիկա
+Վարժիր բանաձևերը, տոկոսները, արմատները և տրամաբանական մտածողությունը։ Յուրաքանչյուր պատասխանից հետո կարդա բացատրությունը, ոչ թե միայն հիշիր պատասխանը։
+
+♟️ Շախմատ
+Սովորիր՝ ինչպես են շարժվում խաղաքարերը, ինչու է կարևոր կենտրոնի վերահսկումը, ինչպես են աշխատում մատը, պատը և ռոշիրովկան։
+
+⚽ Ֆուտբոլ
+Սովորիր աշխարհի գավաթների, ակումբների, լեգենդների, կանոնների և հայտնի մարզադաշտերի մասին։
+
+💻 Տեխնոլոգիա / IT
+Իմացիր ծրագրավորման, ինտերնետի, AI-ի և համակարգիչների հիմնական գաղափարները։
+
+🌍 Աշխարհագրություն, պատմություն, գիտություն և կինո
+Յուրաքանչյուր quiz օգտագործիր որպես փոքր դաս։ Սխալվելու դեպքում կարդա բացատրությունը և փորձիր նորից։
+
+🏆 Խորհուրդ
+Ամեն օր խաղա Օրվա մարտահրավերը՝ սերիա պահելու և badge-ներ ստանալու համար։</string>
+</resources>

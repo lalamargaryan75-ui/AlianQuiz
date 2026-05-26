@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Alians Quiz</string>
+
+    <!-- Language -->
+    <string name="lang_armenian">ՀԱՅ</string>
+    <string name="lang_english">ENG</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Test Your Knowledge</string>
+
+    <!-- Auth -->
+    <string name="sign_in">Sign In</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="sign_in_button">Sign In</string>
+    <string name="register_button">Create Account</string>
+    <string name="sign_in_as_guest">Sign in as Guest</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="have_account">Already have an account?</string>
+    <string name="register_link">Register</string>
+    <string name="signin_link">Sign In</string>
+    <string name="verification_sent">Verification email sent! Please check your inbox.</string>
+    <string name="error_empty_fields">Please fill in all fields</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_short_password">Password must be at least 6 characters</string>
+    <string name="error_signin">Invalid email or password</string>
+    <string name="error_email_exists">This email is already registered</string>
+    <string name="verify_email_title">Verify Your Email</string>
+    <string name="verify_email_message">A verification email has been sent to your address. Please verify before signing in.</string>
+    <string name="ok">OK</string>
+
+    <!-- Home -->
+    <string name="welcome">Welcome!</string>
+    <string name="choose_category">Choose a Category</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="guest_user">Guest</string>
+    <string name="questions_count">10 Questions</string>
+
+    <!-- Categories -->
+    <string name="cat_math">Mathematics</string>
+    <string name="cat_football">Football</string>
+    <string name="cat_chess">Chess</string>
+    <string name="cat_tech">Technology / IT</string>
+    <string name="cat_math_desc">Numbers, Logic &amp; Problem Solving</string>
+    <string name="cat_football_desc">World Cup, Clubs &amp; Legends</string>
+    <string name="cat_chess_desc">Strategy, Pieces &amp; Champions</string>
+    <string name="cat_tech_desc">Computers, Internet &amp; Innovation</string>
+
+    <!-- Quiz -->
+    <string name="question_of">Question %1$d of %2$d</string>
+    <string name="correct">✓ Correct!</string>
+    <string name="wrong">✗ Wrong!</string>
+    <string name="next">Next →</string>
+    <string name="finish">See Results</string>
+    <string name="correct_answer">Correct answer: %1$s</string>
+
+    <!-- Educational cards -->
+    <string name="explanation_label">💡 EXPLANATION</string>
+    <string name="fun_fact_label">⭐ FUN FACT</string>
+
+    <!-- Result -->
+    <string name="your_score">Your Score</string>
+    <string name="out_of">%1$d out of %2$d correct</string>
+    <string name="result_excellent">Excellent! 🏆</string>
+    <string name="result_very_good">Very Good! 🌟</string>
+    <string name="result_good">Good, but needs practice 📚</string>
+    <string name="result_try_again">Try Again! 💪</string>
+    <string name="play_again">Play Again</string>
+    <string name="back_home">Back to Home</string>
+
+    <string name="lang_russian">RU</string>
+    <string name="cat_geography">Geography</string>
+    <string name="cat_history">History</string>
+    <string name="cat_science">Science</string>
+    <string name="cat_cinema">Movies / Cinema</string>
+    <string name="cat_general">General Knowledge</string>
+    <string name="cat_geography_desc">Countries, Capitals &amp; Earth</string>
+    <string name="cat_history_desc">Events, People &amp; Civilizations</string>
+    <string name="cat_science_desc">Space, Nature &amp; Experiments</string>
+    <string name="cat_cinema_desc">Films, Heroes &amp; Stories</string>
+    <string name="cat_general_desc">Mixed smart questions</string>
+
+    <string name="daily_challenge">Daily Challenge</string>
+    <string name="daily_challenge_card">🔥 Daily Challenge
+5 mixed smart questions</string>
+    <string name="learning_mode">Learning Mode</string>
+    <string name="learning_mode_card">📚 Learning Mode
+Read before quiz</string>
+    <string name="premium_stats">🔥 Streak: 0 days • 🏆 Best: 0%</string>
+    <string name="learning_content">🧠 Mathematics
+Practice formulas, percentages, roots and logical thinking. Try to understand the explanation after every answer, not just memorize it.
+
+♟️ Chess
+Learn how each piece moves, why control of the center is important, and how tactics like checkmate, stalemate and castling work.
+
+⚽ Football
+Study World Cup history, clubs, legends, rules and famous stadiums.
+
+💻 Technology / IT
+Learn basic programming, internet, AI and computer concepts.
+
+🌍 Geography, History, Science and Cinema
+Use every quiz as a mini lesson. After a wrong answer, read the explanation and try again.
+
+🏆 Tip
+Play the Daily Challenge every day to build a streak and unlock achievements.</string>
+</resources>
