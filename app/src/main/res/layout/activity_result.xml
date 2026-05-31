@@ -4,7 +4,7 @@
     android:layout_height="match_parent"
     android:background="@drawable/gradient_background">
 
-    <!-- Language switcher -->
+
     <LinearLayout
         android:id="@+id/langSwitcher"
         android:layout_width="wrap_content"
@@ -67,7 +67,6 @@
             android:padding="24dp"
             android:paddingTop="100dp">
 
-            <!-- Score circle -->
             <FrameLayout
                 android:layout_width="160dp"
                 android:layout_height="160dp"
@@ -99,7 +98,6 @@
                 </LinearLayout>
             </FrameLayout>
 
-            <!-- Result card -->
             <androidx.cardview.widget.CardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -162,7 +160,7 @@
                         android:gravity="center"
                         android:layout_marginTop="8dp"/>
 
-                    <!-- Divider -->
+
                     <View
                         android:layout_width="match_parent"
                         android:layout_height="1dp"

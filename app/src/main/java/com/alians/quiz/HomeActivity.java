@@ -105,7 +105,7 @@ public class HomeActivity extends BaseActivity {
             tvUserName.setText(getString(R.string.guest_user));
         } else {
             String email = UserManager.getCurrentUser(this);
-            // Show name part of email
+
             String displayName = email.contains("@") ? email.substring(0, email.indexOf('@')) : email;
             tvUserName.setText(displayName);
         }
@@ -138,7 +138,6 @@ public class HomeActivity extends BaseActivity {
         btnDailyChallenge.setOnClickListener(v -> startQuiz(QuizData.CAT_DAILY));
         btnLearningMode.setOnClickListener(v -> startActivity(new Intent(this, LearningActivity.class)));
 
-        // Hover-like visual feedback
         for (CardView card : new CardView[]{cardMath, cardFootball, cardChess, cardTech, cardGeography, cardHistory, cardScience, cardCinema, cardGeneral}) {
             card.setOnTouchListener((v, event) -> {
                 if (event.getAction() == android.view.MotionEvent.ACTION_DOWN) {
@@ -175,7 +174,7 @@ public class HomeActivity extends BaseActivity {
 
     @Override
     public void onBackPressed() {
-        // Prevent going back without signing out
+
         new AlertDialog.Builder(this)
                 .setMessage(isArmenian() ? "Ցանկանու՞մ եք դուրս գալ։" : isRussian() ? "Вы уверены, что хотите выйти?" : "Are you sure you want to exit?")
                 .setPositiveButton(isArmenian() ? "Այո" : isRussian() ? "Да" : "Yes", (dialog, which) -> finish())

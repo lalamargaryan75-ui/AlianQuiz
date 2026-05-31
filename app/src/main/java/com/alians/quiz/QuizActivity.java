@@ -123,7 +123,7 @@ public class QuizActivity extends BaseActivity {
         answered = false;
         QuizQuestion q = questions.get(currentIndex);
 
-        // Progress
+
         int progress = (int) ((currentIndex / (float) questions.size()) * 100);
         progressBar.setProgress(progress);
 
@@ -131,7 +131,7 @@ public class QuizActivity extends BaseActivity {
                 currentIndex + 1, questions.size()));
         tvQuestion.setText(q.getQuestion());
 
-        // Reset options
+
         String[] opts = q.getOptions();
         for (int i = 0; i < optionViews.length; i++) {
             final int idx = i;
@@ -144,13 +144,13 @@ public class QuizActivity extends BaseActivity {
             optionViews[i].setOnClickListener(v -> handleAnswer(idx));
         }
 
-        // Hide post-answer views
+
         tvFeedback.setVisibility(View.GONE);
         btnNext.setVisibility(View.GONE);
         cardExplanation.setVisibility(View.GONE);
         cardFunFact.setVisibility(View.GONE);
 
-        // Animate question card
+
         tvQuestion.setAlpha(0f);
         tvQuestion.animate().alpha(1f).setDuration(350).start();
     }
@@ -167,13 +167,13 @@ public class QuizActivity extends BaseActivity {
             updateScore();
         }
 
-        // Highlight options with animation
+
         for (int i = 0; i < optionViews.length; i++) {
             optionViews[i].setEnabled(false);
             final TextView view = optionViews[i];
 
             if (i == q.getCorrectIndex()) {
-                // Animate correct answer
+
                 view.animate().scaleX(1.03f).scaleY(1.03f).setDuration(150)
                     .withEndAction(() -> {
                         view.animate().scaleX(1f).scaleY(1f).setDuration(100).start();
@@ -190,7 +190,7 @@ public class QuizActivity extends BaseActivity {
             }
         }
 
-        // Feedback banner
+
         tvFeedback.setVisibility(View.VISIBLE);
         tvFeedback.setAlpha(0f);
         tvFeedback.animate().alpha(1f).setDuration(300).start();
@@ -204,7 +204,7 @@ public class QuizActivity extends BaseActivity {
             tvFeedback.setTextColor(Color.parseColor("#FF6B6B"));
         }
 
-        // Show explanation card if available (with a short delay for polish)
+
         if (q.hasExplanation()) {
             tvExplanation.setText(q.getExplanation());
             cardExplanation.setAlpha(0f);
@@ -212,7 +212,7 @@ public class QuizActivity extends BaseActivity {
             cardExplanation.animate().alpha(1f).setStartDelay(200).setDuration(400).start();
         }
 
-        // Show fun fact card if available
+
         if (q.hasFunFact()) {
             tvFunFact.setText(q.getFunFact());
             cardFunFact.setAlpha(0f);
@@ -220,7 +220,7 @@ public class QuizActivity extends BaseActivity {
             cardFunFact.animate().alpha(1f).setStartDelay(400).setDuration(400).start();
         }
 
-        // Show Next / Finish button
+
         boolean isLast = (currentIndex == questions.size() - 1);
         btnNext.setText(isLast ? getString(R.string.finish) : getString(R.string.next));
         btnNext.setAlpha(0f);

@@ -206,7 +206,7 @@ public class QuizData {
             q.add(q(hy?"Որն է շաբաթվա առաջին աշխատանքային օրը Հայաստանում?":ru?"Какой первый рабочий день недели в Армении?":"What is the first working day of the week in Armenia?",hy?"Երկուշաբթի":ru?"Понедельник":"Monday",hy?"Կիրակի":ru?"Воскресенье":"Sunday",hy?"Շաբաթ":ru?"Суббота":"Saturday",hy?"Ուրբաթ":ru?"Пятница":"Friday",0,hy?"Հայաստանում աշխատանքային շաբաթը սովորաբար սկսվում է երկուշաբթիից։":ru?"В Армении рабочая неделя обычно начинается в понедельник.":"In Armenia the work week usually starts on Monday.",hy?"Օրերի հերթականությունը պետք է իմանալ պլանավորման համար։":ru?"Знание дней важно для планирования.":"Knowing days helps planning."));
             q.add(q(hy?"Որ սարքն է օգտագործվում ջերմաստիճան չափելու համար?":ru?"Какой прибор измеряет температуру?":"Which device measures temperature?",hy?"Բարոմետր":ru?"Барометр":"Barometer",hy?"Թերմոմետր":ru?"Термометр":"Thermometer",hy?"Կոմպաս":ru?"Компас":"Compass",hy?"Միկրոֆոն":ru?"Микрофон":"Microphone",1,hy?"Թերմոմետրը չափում է ջերմաստիճանը։":ru?"Термометр измеряет температуру.":"A thermometer measures temperature.",hy?"Կան սնդիկային, էլեկտրոնային և ինֆրակարմիր թերմոմետրեր։":ru?"Есть ртутные, электронные и инфракрасные термометры.":"There are mercury, digital and infrared thermometers."));
         }
-        // Repeat to ensure quiz has enough shuffled questions
+
         q.addAll(new ArrayList<>(q)); q.addAll(new ArrayList<>(q)); q.addAll(new ArrayList<>(q));
         return q;
     }

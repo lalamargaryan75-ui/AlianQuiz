@@ -20,11 +20,11 @@ public class SplashActivity extends BaseActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_splash);
 
-        // Animate logo
+
         FrameLayout logoCircle = findViewById(R.id.logoCircle);
         animateLogo(logoCircle);
 
-        // Navigate after 2.5 seconds
+
         new Handler(Looper.getMainLooper()).postDelayed(() -> {
             // Always show the sign-in page after splash.
             // Guest and registered users can enter from AuthActivity.

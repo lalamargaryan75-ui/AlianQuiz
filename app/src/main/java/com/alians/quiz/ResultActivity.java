@@ -76,7 +76,7 @@ public class ResultActivity extends BaseActivity {
             else tvStreak.setText("🔥 Daily streak: " + streak + "  •  Best: " + best + "%");
         }
 
-        // Animate score circle
+
         animateScoreCircle();
     }
 
@@ -98,7 +98,7 @@ public class ResultActivity extends BaseActivity {
         set.setFillAfter(true);
         tvPercentage.startAnimation(set);
 
-        // Fade in result message
+
         AlphaAnimation fadeMsg = new AlphaAnimation(0f, 1f);
         fadeMsg.setStartOffset(400);
         fadeMsg.setDuration(500);

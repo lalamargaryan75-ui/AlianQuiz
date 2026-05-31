@@ -5,11 +5,7 @@ import android.content.SharedPreferences;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/**
- * Simple local user manager that simulates registration / sign-in.
- * In a real app you would use Firebase Authentication.
- * For demo/educational purposes: stores hashed credentials locally.
- */
+
 public class UserManager {
     private static final String PREF_NAME = "AliansPref";
     private static final String KEY_USERS = "registered_users";

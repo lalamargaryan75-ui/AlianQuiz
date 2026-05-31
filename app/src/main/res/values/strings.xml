@@ -2,14 +2,12 @@
 <resources>
     <string name="app_name">Alians Quiz</string>
 
-    <!-- Language -->
     <string name="lang_armenian">ՀԱՅ</string>
     <string name="lang_english">ENG</string>
 
-    <!-- Splash -->
     <string name="splash_tagline">Test Your Knowledge</string>
 
-    <!-- Auth -->
+
     <string name="sign_in">Sign In</string>
     <string name="register">Register</string>
     <string name="email">Email</string>
@@ -33,14 +31,14 @@
     <string name="verify_email_message">A verification email has been sent to your address. Please verify before signing in.</string>
     <string name="ok">OK</string>
 
-    <!-- Home -->
+
     <string name="welcome">Welcome!</string>
     <string name="choose_category">Choose a Category</string>
     <string name="sign_out">Sign Out</string>
     <string name="guest_user">Guest</string>
     <string name="questions_count">10 Questions</string>
 
-    <!-- Categories -->
+
     <string name="cat_math">Mathematics</string>
     <string name="cat_football">Football</string>
     <string name="cat_chess">Chess</string>
@@ -50,7 +48,7 @@
     <string name="cat_chess_desc">Strategy, Pieces &amp; Champions</string>
     <string name="cat_tech_desc">Computers, Internet &amp; Innovation</string>
 
-    <!-- Quiz -->
+
     <string name="question_of">Question %1$d of %2$d</string>
     <string name="correct">✓ Correct!</string>
     <string name="wrong">✗ Wrong!</string>
@@ -58,11 +56,11 @@
     <string name="finish">See Results</string>
     <string name="correct_answer">Correct answer: %1$s</string>
 
-    <!-- Educational cards -->
+
     <string name="explanation_label">💡 EXPLANATION</string>
     <string name="fun_fact_label">⭐ FUN FACT</string>
 
-    <!-- Result -->
+
     <string name="your_score">Your Score</string>
     <string name="out_of">%1$d out of %2$d correct</string>
     <string name="result_excellent">Excellent! 🏆</string>

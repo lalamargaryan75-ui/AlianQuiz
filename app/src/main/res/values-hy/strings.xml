@@ -2,14 +2,12 @@
 <resources>
     <string name="app_name">Alians Quiz</string>
 
-    <!-- Language -->
     <string name="lang_armenian">ՀԱՅ</string>
     <string name="lang_english">ENG</string>
 
-    <!-- Splash -->
+
     <string name="splash_tagline">Ստուգի՛ր քո գիտելիքները</string>
 
-    <!-- Auth -->
     <string name="sign_in">Մուտք</string>
     <string name="register">Գրանցում</string>
     <string name="email">Էլ. հասցե</string>
@@ -33,14 +31,14 @@
     <string name="verify_email_message">Հաստատման նամակ է ուղարկվել ձեր հասցեին։ Խնդրում ենք հաստատել մուտք գործելուց առաջ։</string>
     <string name="ok">Լավ</string>
 
-    <!-- Home -->
+
     <string name="welcome">Բարի գալուստ!</string>
     <string name="choose_category">Ընտրե՛ք կատեգորիա</string>
     <string name="sign_out">Ելք</string>
     <string name="guest_user">Հյուր</string>
     <string name="questions_count">10 հարց</string>
 
-    <!-- Categories -->
+
     <string name="cat_math">Մաթեմատիկա</string>
     <string name="cat_football">Ֆուտբոլ</string>
     <string name="cat_chess">Շախմատ</string>
@@ -50,7 +48,7 @@
     <string name="cat_chess_desc">Ռազմավարություն, Խաղաքարեր և Չեմպիոններ</string>
     <string name="cat_tech_desc">Համակարգիչներ, Ինտերնետ և Նորարարություն</string>
 
-    <!-- Quiz -->
+
     <string name="question_of">Հարց %1$d / %2$d</string>
     <string name="correct">✓ Ճիշտ է!</string>
     <string name="wrong">✗ Սխալ է!</string>
@@ -58,11 +56,10 @@
     <string name="finish">Տեսնել արդյունքները</string>
     <string name="correct_answer">Ճիշտ պատասխան՝ %1$s</string>
 
-    <!-- Educational cards -->
+
     <string name="explanation_label">💡 ԲԱՑԱՏՐՈՒԹՅՈՒՆ</string>
     <string name="fun_fact_label">⭐ ՀԵՏԱՔՐՔԻՐ ՓԱՍՏ</string>
 
-    <!-- Result -->
     <string name="your_score">Ձեր արդյունքը</string>
     <string name="out_of">%1$d ճիշտ %2$d-ից</string>
     <string name="result_excellent">Գերազանց! 🏆</string>

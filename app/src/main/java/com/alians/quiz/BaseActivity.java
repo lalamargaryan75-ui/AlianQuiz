@@ -36,7 +36,7 @@ public abstract class BaseActivity extends AppCompatActivity {
     }
 
     protected void setupLanguageButtons(TextView btnHy, TextView btnEn, TextView btnRu) {
-        // Keep language button labels fixed, so they do not change after switching locale.
+
         btnHy.setText("ՀԱՅ");
         btnEn.setText("ENG");
         if (btnRu != null) btnRu.setText("RU");

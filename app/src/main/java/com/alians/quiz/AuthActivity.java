@@ -36,8 +36,6 @@ public class AuthActivity extends BaseActivity {
         switchToSignIn();
     }
 
-    // This screen updates immediately, without recreating the Activity.
-    // It behaves like the language buttons on the next page, but changes the Sign In page itself.
     @Override
     protected void applyLanguage(String langCode) {
         changeAuthLanguage(langCode);

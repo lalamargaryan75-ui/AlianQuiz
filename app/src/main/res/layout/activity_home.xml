@@ -4,7 +4,6 @@
     android:layout_height="match_parent"
     android:background="@drawable/gradient_background">
 
-    <!-- Top bar -->
     <RelativeLayout
         android:id="@+id/topBar"
         android:layout_width="match_parent"
@@ -44,7 +43,6 @@
                 android:layout_marginTop="4dp"/>
         </LinearLayout>
 
-        <!-- Language + Logout on right -->
         <LinearLayout
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -108,7 +106,6 @@
         </LinearLayout>
     </RelativeLayout>
 
-    <!-- Category title -->
     <TextView
         android:id="@+id/tvChooseCategory"
         android:layout_width="wrap_content"
@@ -121,7 +118,6 @@
         android:textSize="22sp"
         android:textStyle="bold"/>
 
-    <!-- Categories grid -->
     <ScrollView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
@@ -136,7 +132,6 @@
             android:padding="16dp"
             android:paddingBottom="40dp">
 
-            <!-- Premium features -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -172,7 +167,6 @@
                     android:padding="10dp"/>
             </LinearLayout>
 
-            <!-- Row 1 -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="180dp"
@@ -284,7 +278,6 @@
 
             </LinearLayout>
 
-            <!-- Row 2 -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="180dp"
